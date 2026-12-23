@@ -19,7 +19,26 @@ A command-line calculator built with Python.
 ```bash
 python DRYcalculator.py
 ```
+### 2. To-Do List
+
+A command-line task management application built with Python.
+
+**Features:**
+- Add tasks.
+- View all tasks.
+- Delete tasks by name.
+- Input validation.
+- Handles empty task lists.
+- Interactive menu.
+
+**Run:**
+```bash
+python toDoList.py
+```
 
 ## License
 
 This project is licensed under the MIT License.
+
+
+هكذا ؟
