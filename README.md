@@ -58,7 +58,7 @@ A command-line library management system built with Python and Object-Oriented P
 **Run:**
 
 ```bash
-python libraryManagement.py
+python LMS.py
 ```
 
 ## License
