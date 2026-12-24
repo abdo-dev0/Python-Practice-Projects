@@ -9,6 +9,7 @@ A collection of Python projects built while learning programming.
 A command-line calculator built with Python.
 
 **Features:**
+
 - Addition, subtraction, multiplication, and division.
 - Input validation.
 - Handles invalid numbers and operations.
@@ -16,14 +17,17 @@ A command-line calculator built with Python.
 - Allows repeated calculations.
 
 **Run:**
+
 ```bash
 python DRYcalculator.py
 ```
+
 ### 2. To-Do List
 
 A command-line task management application built with Python.
 
 **Features:**
+
 - Add tasks.
 - View all tasks.
 - Delete tasks by name.
@@ -32,13 +36,31 @@ A command-line task management application built with Python.
 - Interactive menu.
 
 **Run:**
+
 ```bash
 python toDoList.py
+```
+
+### 3. Library Management System
+
+A command-line library management system built with Python and Object-Oriented Programming (OOP).
+
+**Features:**
+
+- Add new books.
+- View all books.
+- Search for books by title.
+- Borrow books.
+- Return borrowed books.
+- Prevent duplicate book titles.
+- Interactive menu.
+
+**Run:**
+
+```bash
+python libraryManagement.py
 ```
 
 ## License
 
 This project is licensed under the MIT License.
-
-
-هكذا ؟
