@@ -61,6 +61,15 @@ A command-line library management system built with Python and Object-Oriented P
 python LMS.py
 ```
 
+
+### Personal Notes Manager
+A command-line application built with Python that allows users to create, view, search, edit, and delete personal notes. Notes are stored in a text file to maintain persistence between program executions.
+
+**Run:**
+
+```bash
+python PNM.py
+```
 ## License
 
 This project is licensed under the MIT License.
