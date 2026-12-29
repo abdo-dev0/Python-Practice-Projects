@@ -83,6 +83,34 @@ A command-line personal notes management application built with Python. It allow
 python PNM.py
 ```
 
+### 5. CSV Sales Data Analyzer
+
+A command-line sales data analysis application built with Python. It reads sales records from a CSV file and generates useful sales statistics.
+
+**Features:**
+
+- Calculate total quantity sold.
+- Calculate total revenue.
+- Display the quantity sold for each product.
+- Calculate revenue by category.
+- Identify the best-selling product.
+- Search for products by name.
+- Handle missing and empty CSV files.
+- Detect invalid numerical values and handle them appropriately.
+- Interactive menu.
+
+**Run:**
+
+```bash
+python SDA.py
+```
+
+## Technologies Used
+
+- Python
+- CSV Module
+- OS Module
+
 ## License
 
 This project is licensed under the MIT License.
